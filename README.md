@@ -1,0 +1,1 @@
+Data and code for the manuscript, "Aversive conditioning supports short-term conflict resolution and long-term coexistence with grizzly bears". Data have been stripped of sensitive information, including bear ID and locations
